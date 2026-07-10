@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Book a wellbeing workshop, family support session, or corporate programme with Healing Hearts & Homes CIC. Fast, simple enquiry form.">
+<meta property="og:title" content="Book a Session — Healing Hearts & Homes CIC">
+<meta property="og:description" content="Book a wellbeing workshop, family support session, or corporate programme with Healing Hearts & Homes CIC. Fast, simple enquiry form.">
+<meta property="og:image" content="logo.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Book a Session — Healing Hearts & Homes CIC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <a class="brand" href="index.html">
+      <img src="logo.jpg" alt="Healing Hearts & Homes CIC logo">
+      Healing Hearts &amp; Homes
+    </a>
+    <ul class="navlinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services &amp; pricing</a></li>
+      <li><a href="audience.html">Who we work with</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="booking.html" class="active">Book</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    <li><a href="policies.html">Policies</a></li>
+    </ul>
+    <a class="nav-cta" href="contact.html">Book a consultation</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services &amp; pricing</a>
+    <a href="audience.html">Who we work with</a>
+    <a href="events.html">Events</a>
+    <a href="booking.html" class="active">Book</a>
+    <a href="contact.html">Contact</a>
+    <a href="policies.html">Policies</a>
+    <a href="contact.html" class="mobile-cta">Book a consultation</a>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="wrap">
+    <img class="mark" src="logo.jpg" alt="">
+    <div class="eyebrow">Book a session</div>
+    <h1>Tell us what you need</h1>
+    <p class="lede">Fill this in and it'll open a pre-filled email to send us — no account or sign-up needed. We reply within two working days.</p>
+  </div>
+</section>
+
+<section class="booking" id="booking" style="border-top:none;">
+  <div class="wrap" style="max-width:720px;">
+    <form class="book-form" id="bookForm" action="https://formspree.io/f/mrewnypl" method="POST">
+      <div class="form-row">
+        <div class="field">
+          <label for="bf-name">Your name</label>
+          <input id="bf-name" name="name" type="text" placeholder="Jane Smith" required>
+        </div>
+        <div class="field">
+          <label for="bf-org">Organisation</label>
+          <input id="bf-org" name="org" type="text" placeholder="Riverside Primary School">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="field">
+          <label for="bf-email">Email</label>
+          <input id="bf-email" name="email" type="email" placeholder="jane@example.org" required>
+        </div>
+        <div class="field">
+          <label for="bf-phone">Phone (optional)</label>
+          <input id="bf-phone" name="phone" type="tel" placeholder="07xxx xxxxxx">
+        </div>
+      </div>
+      <div class="field">
+        <label for="bf-service">Service you're interested in</label>
+        <select id="bf-service" name="service">
+          <option>Workplace Wellbeing Workshops</option>
+          <option>Staff Emotional Support Sessions</option>
+          <option>Team-Building Healing Circles</option>
+          <option>Domestic Abuse Awareness Training</option>
+          <option>Family Support &amp; Parenting Workshops</option>
+          <option>Youth Wellbeing Workshops</option>
+          <option>Corporate Retreats &amp; Reset Days</option>
+          <option>Annual Corporate Wellbeing Package</option>
+          <option>Not sure yet — advise me</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="bf-message">A little about what you need</label>
+        <textarea id="bf-message" name="message" placeholder="Group size, preferred dates, anything you'd like us to know..."></textarea>
+      </div>
+      <input type="hidden" name="_subject" value="New booking enquiry — Healing Hearts &amp; Homes">
+      <button class="book-submit" type="submit">Send enquiry</button>
+      <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+      <div class="form-note">We'll get back to you within two working days. Prefer email? Write to us directly at <a href="mailto:healheartshomes@gmail.com" style="color:var(--gold-light);">healheartshomes@gmail.com</a>.</div>
+    </form>
+  </div>
+</section>
+
+<section class="faq-nudge">
+  <div class="wrap">
+    <p>Have a question about pricing, safeguarding, or how sessions work? <a href="index.html#faq">See our FAQ</a>.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <div class="brand-mark">
+        <img src="logo.jpg" alt="Healing Hearts & Homes CIC logo">
+      </div>
+      <p class="footer-blurb">Restoring families. Protecting future generations. Corporate wellbeing, family support and safeguarding training delivered with compassion and practical care.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services &amp; pricing</a>
+      <a href="audience.html">Who we work with</a>
+    <a href="events.html">Events</a>
+    </div>
+    <div class="footer-col">
+      <h4>Get in touch</h4>
+      <a href="booking.html">Book a session</a>
+      <a href="contact.html">Contact us</a>
+      <a href="index.html#faq">FAQ</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    Healing Hearts &amp; Homes CIC · Corporate Wellbeing Services · © 2026 · <a href="policies.html" style="color:inherit;">Terms &amp; Policies</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
