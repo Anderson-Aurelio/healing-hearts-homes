@@ -308,3 +308,30 @@ document.addEventListener('DOMContentLoaded', function(){
     });
   });
 })();
+
+// ---------- Sub-nav scroll-spy (Community Programmes page) ----------
+(function(){
+  document.addEventListener('DOMContentLoaded', function(){
+    var links = document.querySelectorAll('.subnav-inner a');
+    if(!links.length) return;
+
+    var sections = Array.prototype.map.call(links, function(a){
+      return document.querySelector(a.getAttribute('href'));
+    }).filter(Boolean);
+
+    function setActive(id){
+      links.forEach(function(a){
+        a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+      });
+    }
+
+    if('IntersectionObserver' in window){
+      var obs = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
+          if(entry.isIntersecting){ setActive(entry.target.id); }
+        });
+      }, {rootMargin: '-35% 0px -55% 0px', threshold: 0});
+      sections.forEach(function(sec){ obs.observe(sec); });
+    }
+  });
+})();
