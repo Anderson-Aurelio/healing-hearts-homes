@@ -115,9 +115,9 @@ document.addEventListener('DOMContentLoaded', function(){
 (function(){
   // TODO: replace '#' with your real page URLs
   var SOCIAL_LINKS = {
-    instagram: '#',
-    facebook: '#',
-    linkedin: '#'
+    instagram: 'https://www.instagram.com/healing_heartsandhomes/',
+    facebook: 'https://www.facebook.com/profile.php?id=61591801507125',
+    linkedin: 'https://www.linkedin.com/company/healing-hearts-homes-cic/'
   };
 
   document.addEventListener('DOMContentLoaded', function(){
